@@ -1,6 +1,8 @@
 # دليل أكواد الجهات — i-Score مصر
 
-الموقع الحي: https://egypt-finance-tools.github.io/iscore-codes-egypt/
+الموقع الحي: https://iscore-codes-egypt.github.io/
+
+الإصدار الحالي: 1.0.0
 
 دليل أكواد الجهات الأعضاء في آي سكور مصر: 1,081 جهة مسجلة في الدليل. ملف واحد مستقل يعمل دون اتصال بالإنترنت.
 
